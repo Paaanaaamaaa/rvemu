@@ -1,2 +1,3 @@
-# rvemu
-A from-scratch RISC-V (RV32IMA) CPU emulator in Rust
+#trel
+
+trel is a small, self-contained virtual machine monitor for Linux/KVM, written from scratch in Rust. 
